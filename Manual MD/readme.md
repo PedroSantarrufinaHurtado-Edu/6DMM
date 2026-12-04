@@ -36,7 +36,7 @@ Lista de comprobación:
 ### Fragmento de código:
 ---
    
-```
+```html
 <!DOCTYPE html>
 <html>
 <head>
