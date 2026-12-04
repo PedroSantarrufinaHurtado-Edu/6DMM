@@ -51,7 +51,7 @@ Lista de comprobación:
 ### Ejemplo de tabla:
 
 | Encabezado1 | Encabezado2 | Encabezado3 |
-| --- | --- | --- |
+| :--- | :---: | ---: |
 |Celda 1-1 | Celda 2-1 | Celda 3-1 |
 |Celda 1-2 | Celda 2-2 | Celda 3-2 |
 |Celda 1-3 | Celda 2-3 | Celda 3-3 |
