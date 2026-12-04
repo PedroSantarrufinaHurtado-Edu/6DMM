@@ -47,3 +47,9 @@ Fragmento de código:
 ```
 
 [Enlace al repositorio de 6DMM](https://github.com/PedroSantarrufinaHurtado-Edu/6DMM)
+
+| Encabezado1 | Encabezado2 | Encabezado3 |
+| --- | --- | --- |
+|Celda 1-1 | Celda 2-1 | Celda 3-1 |
+|Celda 1-2 | Celda 2-2 | Celda 3-2 |
+|Celda 1-3 | Celda 2-3 | Celda 3-3 |
