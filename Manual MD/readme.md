@@ -33,7 +33,7 @@ Lista de comprobación:
 3. Elemento 3
 4. Elemento 4
 
-Fragmento de código:
+### Fragmento de código:
 ---
    
 ```
@@ -47,6 +47,8 @@ Fragmento de código:
 ```
 
 [Enlace al repositorio de 6DMM](https://github.com/PedroSantarrufinaHurtado-Edu/6DMM)
+
+### Ejemplo de tabla:
 
 | Encabezado1 | Encabezado2 | Encabezado3 |
 | --- | --- | --- |
