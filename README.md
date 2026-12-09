@@ -3,3 +3,4 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 ----
 - Pedro Santarrufina
 - David Pla Herrero 
+- Thomas Martinez
