@@ -4,6 +4,7 @@
 
 * Pedro Santarrufina
 * David Pla Herrero
+* Pedro David Gutiérrez Fernández
 * Teo Morales Velasco
 * Iker Mestre Muñoz
 
