@@ -11,6 +11,9 @@ Lista de películas:
 - Origen
 - Dune
 - Shutter Island
+- Interstellar
+- La bola negra
+- La odisea
 - Scream 
 - Viernes 13 
 - Terrifier 
