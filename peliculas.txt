@@ -11,12 +11,15 @@ Lista de películas:
 - Origen
 - Dune
 - Shutter Island
-Scream 
-Viernes 13 
-Terrifier 
-"El ni�o y la garza" 
-"Avengers: Doomsday" 
-"Tadeo Jones"
-La sociedad de los poetas muertos
-Transformers 
-Misión Imposible 
+- Scream 
+- Viernes 13 
+- Terrifier 
+- El ni o y la garza
+- Avengers: Doomsday
+- Tadeo Jones
+- Avengers: La era de ultron
+- One Piece Stampede
+- Obsession
+- La sociedad de los poetas muertos
+- Transformers 
+- Misión Imposible 
