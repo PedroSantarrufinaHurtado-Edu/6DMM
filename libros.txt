@@ -2,3 +2,6 @@ Libros
 IT 
 Into The Pit 
 Invencible 
+1984
+Guía para el autoestopista galactico
+Pro git
