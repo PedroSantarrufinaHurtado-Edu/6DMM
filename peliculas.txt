@@ -1,19 +1,22 @@
 Lista de películas:
-Shreck
-Shreck II
-El reotrno del Rey
-Scream
-Viernes 13
-Terrifier
-Fight Club
-Tenet
-Cars
-Origen
-Dune
-Shutter Island
-Interstellar
-El origen
-Interestatal 60
-El ni�o y la garza
-Avengers: Doomsday
-Tadeo Jones
+- Shreck
+- Shreck II
+- El reotrno del Rey
+- Scream
+- Viernes 13
+- Terrifier
+- Fight Club
+- Tenet
+- Cars
+- Origen
+- Dune
+- Shutter Island
+Scream 
+Viernes 13 
+Terrifier 
+"El ni�o y la garza" 
+"Avengers: Doomsday" 
+"Tadeo Jones"
+La sociedad de los poetas muertos
+Transformers 
+Misión Imposible 
