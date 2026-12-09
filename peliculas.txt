@@ -5,3 +5,6 @@ Lista de películas:
 Scream 
 Viernes 13 
 Terrifier 
+- pelicula1
+- pelicula2
+- pelicula3
