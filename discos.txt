@@ -1,7 +1,10 @@
 Discos
-Thriller 
-Back in Black 
-Rumours 
+Thriller
+Back in Black
+Rumours
+Thriller - Michael Jackson
+Abbey Road - The Beatles
+Back in Black - AC/DC
 Humbug
 House of Balloons
 Octane
@@ -14,3 +17,6 @@ PILF
 166 (Deluxe)
 Sordo de un pie
 Daisy
+Discovery
+Travelling Without Moving
+Brasilian Skies
