@@ -2,3 +2,6 @@ Libros
 IT 
 Into The Pit 
 Invencible 
+"Metamorphosis" 
+"Soy el numero 4" 
+"Los juegos del hambre" 
