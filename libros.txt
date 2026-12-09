@@ -2,6 +2,15 @@ Libros
 IT
 Into The Pit
 Invencible
-- El señor de los anillos - J.R.R. Tolkien
-- Don Quijote de la Mancha - Miguel de Cervantes
-- Harry Potter y la piedra filosofal - J.K. Rowling
+El señor de los anillos - J.R.R. Tolkien
+Don Quijote de la Mancha - Miguel de Cervantes
+Harry Potter y la piedra filosofal - J.K. Rowling
+1984
+Guía para el autoestopista galactico
+Pro git
+La fundación
+Capitan calzoncillos
+El diario de greg
+Metamorphosis 
+Soy el numero 4 
+Los juegos del hambre 
