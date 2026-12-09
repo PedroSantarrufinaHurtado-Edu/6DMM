@@ -7,4 +7,5 @@
 * Pedro David Gutiérrez Fernández
 * Teo Morales Velasco
 * Iker Mestre Muñoz
+* Sergio Candelas
 
