@@ -1,4 +1,3 @@
-# 6DMM
 Repositorio para entornos de desarrollo del grupo 6DMM
 ----
 
@@ -8,4 +7,4 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 * Teo Morales Velasco
 * Iker Mestre Muñoz
 * Thomas Martinez
-
+* Zijian Pan
