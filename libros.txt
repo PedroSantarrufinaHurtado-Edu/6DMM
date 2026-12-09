@@ -1,16 +1,25 @@
-Libros
-IT 
-Into The Pit 
-Invencible 
-1984
-Guía para el autoestopista galactico
-Pro git
-La fundación
-Capitan calzoncillos
-El diario de greg
-"Metamorphosis" 
-"Soy el numero 4" 
-"Los juegos del hambre" 
-Anna Karenina
-Cumbres Borrascosas
-El hombre llamado Ove
+Lista de libros:
+- IT
+- Into The Pit
+- Invencible
+- El señor de los anillos - J.R.R. Tolkien
+- Don Quijote de la Mancha - Miguel de Cervantes
+- Harry Potter y la piedra filosofal - J.K. Rowling
+- 1984
+- Guía para el autoestopista galactico
+- Pro git
+- La fundación
+- Capitan calzoncillos
+- El diario de greg
+- Anna Karenina
+- Cumbres Borrascosas
+- El hombre llamado Ove
+- Metamorphosis
+- Soy el numero 4
+- Los juegos del hambre
+- One Piece
+- NANA
+- Cujo
+- Viaje al centro de la tierra
+- Moby Dick
+- El Lazarillo de Tormes
