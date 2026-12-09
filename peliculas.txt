@@ -8,3 +8,6 @@ Lista de películas:
 - Fight Club
 - Tenet
 - Cars
+- Origen
+- Dune
+- Shutter Island
