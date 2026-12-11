@@ -6,6 +6,7 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 * Pedro David Gutiérrez Fernández
 * Teo Morales Velasco
 * Iker Mestre Muñoz
+* Sergio Candelas
 * Olga Varfolomeeva
 * Adrián Vázquez Bonillo
 * Santiago Alberto Morales Mendoza
