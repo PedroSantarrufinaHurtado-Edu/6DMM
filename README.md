@@ -11,3 +11,4 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 * Santiago Alberto Morales Mendoza
 * Thomas Martinez
 * Zijian Pan
+* Angel Eduardo Velazco Varela
