@@ -29,3 +29,6 @@ Lista de libros:
 - El hombre más feliz del mundo
 - Harry Potter
 - Cuando era niño soñaba
+- La sombra del viento - Carlos Ruiz Zafón
+- El nombre del viento - Patrick Rothfuss
+- Fahrenheit 451 - Ray Bradbury
