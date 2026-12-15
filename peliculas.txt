@@ -29,3 +29,6 @@ Lista de películas:
 - Avengers: Endgame
 - Son como niños
 - Spiderman NWH
+- Blade Runner 2049
+- La llegada
+- Whiplash
