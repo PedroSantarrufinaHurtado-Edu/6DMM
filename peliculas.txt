@@ -29,3 +29,6 @@ Lista de películas:
 - Avengers: Endgame
 - Son como niños
 - Spiderman NWH
+- Sharknado
+- El ataque de los tomates asesinos
+- Scary Movie 5
