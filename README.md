@@ -1,5 +1,4 @@
-Repositorio para entornos de desarrollo del grupo 6DMM
-----
+## Repositorio para entornos de desarrollo del grupo 6DMM
 
 * Pedro Santarrufina
 * David Pla Herrero
@@ -13,3 +12,5 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 * Thomas Martinez
 * Zijian Pan
 * Angel Eduardo Velazco Varela
+* Marcos Collado Bueso
+
