@@ -13,3 +13,4 @@ Repositorio para entornos de desarrollo del grupo 6DMM
 * Thomas Martinez
 * Zijian Pan
 * Angel Eduardo Velazco Varela
+* Andres Yida Ji Lin

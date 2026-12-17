@@ -29,3 +29,6 @@ Lista de libros:
 - El hombre más feliz del mundo
 - Harry Potter
 - Cuando era niño soñaba
+- El Principito - Antoine de Saint-Exupéry
+- Cien años de soledad - Gabriel García Márquez
+- Crónica de una muerte anunciada - Gabriel García Márquez
